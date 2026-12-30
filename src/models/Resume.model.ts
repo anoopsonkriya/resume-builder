@@ -1,5 +1,5 @@
-import mongoose from "mongoose";
 import { IResume } from "@/types/resume.types";
+import mongoose from "mongoose";
 
 const resumeSchema = new mongoose.Schema<IResume>(
   {
@@ -10,12 +10,10 @@ const resumeSchema = new mongoose.Schema<IResume>(
     },
     title: {
       type: String,
-      required: true,
       default: "",
     },
     summary: {
       type: String,
-      required: true,
       default: "",
     },
     personalInfo: {
@@ -80,5 +78,5 @@ const resumeSchema = new mongoose.Schema<IResume>(
 );
 
 
-const ResumeModel = mongoose.model('Resume', resumeSchema);
+const ResumeModel = mongoose.model("Resume", resumeSchema, "resume");
 export default ResumeModel;
