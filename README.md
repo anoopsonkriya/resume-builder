@@ -38,3 +38,8 @@ MIDDLEWARES
 
 TYPES
 
+
+## What to do
+
+Resume -> khud se nahi banana
+userId -> blank resume create karenge linked with id => fir info mangenge => info update krenge

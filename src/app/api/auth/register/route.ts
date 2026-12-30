@@ -1,9 +1,9 @@
+import { generateToken } from "@/lib/jwt";
 import { connectDB } from "@/lib/mongodb";
-import UserModel from "@/models/user.model";
+import UserModel from "@/models/User.model";
 import { ApiResponse } from "@/types/api.types";
 import { RegisterBody } from "@/types/user.types";
 import { NextRequest, NextResponse } from "next/server";
-import { generateToken } from "@/lib/jwt";
 
 export async function POST(req: NextRequest) {
   try {
