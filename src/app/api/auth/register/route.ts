@@ -36,6 +36,7 @@ export async function POST(req: NextRequest) {
     }
 
     const newUser = new UserModel({ name, email, mobile, password });
+    await newUser.save();
 
     const token = await generateToken({ userId: newUser._id.toString() });
 
